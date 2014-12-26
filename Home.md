@@ -4,4 +4,4 @@ Welcome to the dian-server wiki!
 
 [API](api)
 
-[wrapvirtualenv](wrapvirtualenv)
+[virtualenvwrapper](virtualenvwrapper)
