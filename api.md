@@ -1,0 +1,19 @@
+### 获取登陆token
+
+```
+curl -X POST http://127.0.0.1:8000/api-token-auth/ -d username=david@dk26.com -d password=123456
+```
+
+```
+{"token": "7a8c763aa45ff79acdd3f657ea8eda2b44b863ba"}
+```
+
+### 使用token调用接口
+
+```
+curl -X GET http://127.0.0.1:8000/account/my-account/ -H 'Authorization: Token 7a8c763aa45ff79acdd3f657ea8eda2b44b863ba'
+```
+
+```
+{"username": "david@dk26.com", "email": "david@dk26.com", "alias": null}
+```
