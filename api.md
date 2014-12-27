@@ -108,3 +108,12 @@ curl -X PUT http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c2
 ```
 {"id": 1, "table_number": "minTable3", "table_type": 2, "status": "initial"}
 ```
+
+**_DELETE_**
+```
+curl -X DELETE http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+```
+
+```
+None
+```
