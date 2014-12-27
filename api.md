@@ -20,8 +20,7 @@ curl -X GET http://127.0.0.1:8000/account/my-account/ -H 'Authorization: Token 7
 
 ### 使用Table Type的api ###
 
-#### POST ####
-
+**_POST_**
 ```
 curl -X POST http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d name=mid\ table -d min_seats=2 -d max_seats=5
 ```
@@ -30,7 +29,7 @@ curl -X POST http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8
 {"id": 1, "name": "mid table", "min_seats": 2, "max_seats": 5}
 ```
 
-### 使用Table Type的List GET接口
+**_List Get_**
 
 ```
 curl -X GET http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
@@ -40,8 +39,7 @@ curl -X GET http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f
 [{"id": 1, "name": "mid table", "min_seats": 2, "max_seats": 5}, {"id": 2, "name": "mid table", "min_seats": 2, "max_seats": 5}]
 ```
 
-### 使用Table Type的delete接口
-
+**_Delete_**
 ```
 curl -X DELETE http://127.0.0.1:8000/table/table-type/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
@@ -50,8 +48,7 @@ curl -X DELETE http://127.0.0.1:8000/table/table-type/1/ -H 'Authorization: Toke
 NONE
 ```
 
-### 使用Table Type的GET接口
-
+**_GET_**
 ```
 curl -X GET http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
