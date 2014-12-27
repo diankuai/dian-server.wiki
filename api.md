@@ -90,3 +90,21 @@ curl -X GET http://127.0.0.1:8000/table/table/ -H 'Authorization: Token d8f6c228
 ```
 [{"id": 1, "table_number": "22", "table_type": 2, "status": "initial"}]
 ```
+
+**_GET_**
+```
+curl -X GET http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+```
+
+```
+{"id": 1, "table_number": "minTable2", "table_type": 2, "status": "initial"}
+```
+
+**_PUT_**
+```
+curl -X PUT http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=minTable3
+```
+
+```
+{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "initial"}
+```
