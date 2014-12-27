@@ -45,4 +45,15 @@ curl -X DELETE http://127.0.0.1:8000/table/table-type/1/ -H 'Authorization: Toke
 ```
 
 ```
+NONE
+```
+
+### 使用Table Type的GET接口
+
+```
+curl -X GET http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+```
+
+```
+{"id": 2, "name": "mid table", "min_seats": 2, "max_seats": 5}
 ```
