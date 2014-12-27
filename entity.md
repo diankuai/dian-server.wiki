@@ -25,5 +25,5 @@
 
 * phone
 * table_type
-* quene_number
+* queue_number
 * table
