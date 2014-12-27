@@ -6,13 +6,13 @@
 * description
 * background
 
-## Table
+### Table
 
 * table_number(string)
 * table_type
 * status
 
-## TableType
+### TableType
 
 * name
 * min_seats
