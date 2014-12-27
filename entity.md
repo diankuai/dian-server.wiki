@@ -21,7 +21,7 @@
 
 ## 取号
 
-## Regstration
+### Regstration
 
 * phone
 * table_type
