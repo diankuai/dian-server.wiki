@@ -8,7 +8,7 @@
 
 ## Table
 
-* number(string)
+* table_number(string)
 * table_type
 * status
 
@@ -23,5 +23,7 @@
 
 ## Regstration
 
-* number
+* phone
+* table_type
+* quene_number
 * table
