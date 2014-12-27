@@ -56,3 +56,12 @@ curl -X GET http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d
 ```
 {"id": 2, "name": "mid table", "min_seats": 2, "max_seats": 5}
 ```
+
+**_PUT_**
+```
+curl -X PUT http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d min_seats=3
+```
+
+```
+{"id": 2, "name": "mid table", "min_seats": 3, "max_seats": 5}
+```
