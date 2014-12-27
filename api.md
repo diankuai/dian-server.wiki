@@ -65,3 +65,19 @@ curl -X PUT http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d
 ```
 {"id": 2, "name": "mid table", "min_seats": 3, "max_seats": 5}
 ```
+
+### 使用Table的API ###
+
+**_POST_**
+```
+curl -X POST http://127.0.0.1:8000/table/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=10 -d table_type=2
+```
+
+```
+{
+    "id": 1,
+    "table_number": "22",
+    "table_type": 2,
+    "status": "initial"
+}
+```
