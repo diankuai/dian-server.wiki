@@ -2,6 +2,8 @@ Welcome to the dian-server wiki!
 
 [开发环境准备](develop-prepare)
 
+[实体](entity)
+
 [API](api)
 
 [virtualenvwrapper](virtualenvwrapper)
