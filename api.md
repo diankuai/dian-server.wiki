@@ -18,7 +18,9 @@ curl -X GET http://127.0.0.1:8000/account/my-account/ -H 'Authorization: Token 7
 {"username": "david@dk26.com", "email": "david@dk26.com", "alias": null}
 ```
 
-### 使用Table Type的POST接口
+### 使用Table Type的api ###
+
+#### POST ####
 
 ```
 curl -X POST http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d name=mid\ table -d min_seats=2 -d max_seats=5
