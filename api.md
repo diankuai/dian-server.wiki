@@ -70,7 +70,7 @@ curl -X PUT http://127.0.0.1:8000/restaurant/table-type/2/ -H 'Authorization: To
 
 **_POST_**
 ```
-curl -X POST http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=10 -d table_type=2
+curl -X POST http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=22 -d table_type=2
 ```
 
 ```
@@ -89,7 +89,7 @@ curl -X GET http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8f
 ```
 
 ```
-[{"id": 1, "table_number": "22", "table_type": 2, "status": "initial"}]
+[{"id": 1, "table_number": "22", "table_type": 2, "status": "idle", "regstration": null}]
 ```
 
 **_GET_**
@@ -98,7 +98,7 @@ curl -X GET http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 ```
 
 ```
-{"id": 1, "table_number": "minTable2", "table_type": 2, "status": "initial"}
+{"id": 1, "table_number": "minTable2", "table_type": 2, "status": "idle", "regstration": null}
 ```
 
 **_PUT_**
@@ -107,7 +107,7 @@ curl -X PUT http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 ```
 
 ```
-{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "initial"}
+{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "idle", "regstration": null}
 ```
 
 **_DELETE_**
