@@ -22,7 +22,7 @@ curl -X GET http://127.0.0.1:8000/account/my-account/ -H 'Authorization: Token 7
 
 **_POST_**
 ```
-curl -X POST http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d name=mid\ table -d min_seats=2 -d max_seats=5
+curl -X POST http://127.0.0.1:8000/restaurant/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d name=mid\ table -d min_seats=2 -d max_seats=5
 ```
 
 ```
@@ -32,7 +32,7 @@ curl -X POST http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8
 **_List Get_**
 
 ```
-curl -X GET http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+curl -X GET http://127.0.0.1:8000/restaurant/table-type/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
 
 ```
@@ -41,7 +41,7 @@ curl -X GET http://127.0.0.1:8000/table/table-type/ -H 'Authorization: Token d8f
 
 **_Delete_**
 ```
-curl -X DELETE http://127.0.0.1:8000/table/table-type/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+curl -X DELETE http://127.0.0.1:8000/restaurant/table-type/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
 
 ```
@@ -50,7 +50,7 @@ NONE
 
 **_GET_**
 ```
-curl -X GET http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+curl -X GET http://127.0.0.1:8000/restaurant/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
 
 ```
@@ -59,7 +59,7 @@ curl -X GET http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d
 
 **_PUT_**
 ```
-curl -X PUT http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d min_seats=3
+curl -X PUT http://127.0.0.1:8000/restaurant/table-type/2/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d min_seats=3
 ```
 
 ```
@@ -70,7 +70,7 @@ curl -X PUT http://127.0.0.1:8000/table/table-type/2/ -H 'Authorization: Token d
 
 **_POST_**
 ```
-curl -X POST http://127.0.0.1:8000/table/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=10 -d table_type=2
+curl -X POST http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=10 -d table_type=2
 ```
 
 ```
@@ -78,13 +78,14 @@ curl -X POST http://127.0.0.1:8000/table/table/ -H 'Authorization: Token d8f6c22
     "id": 1,
     "table_number": "22",
     "table_type": 2,
-    "status": "initial"
+    "status": "idle",
+    "regstration": null
 }
 ```
 
 **_List Get_**
 ```
-curl -X GET http://127.0.0.1:8000/table/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+curl -X GET http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
 
 ```
@@ -93,7 +94,7 @@ curl -X GET http://127.0.0.1:8000/table/table/ -H 'Authorization: Token d8f6c228
 
 **_GET_**
 ```
-curl -X GET http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+curl -X GET http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
 
 ```
@@ -102,7 +103,7 @@ curl -X GET http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c2
 
 **_PUT_**
 ```
-curl -X PUT http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=minTable3
+curl -X PUT http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d table_number=minTable3
 ```
 
 ```
@@ -111,7 +112,7 @@ curl -X PUT http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c2
 
 **_DELETE_**
 ```
-curl -X DELETE http://127.0.0.1:8000/table/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
+curl -X DELETE http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d'
 ```
 
 ```
