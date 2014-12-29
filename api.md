@@ -90,10 +90,12 @@ curl -X GET http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 ```
 
 **_叫号过程，更新桌面状态(PUT)_**
+
 通过table的状态转化，完成号码发放，包含以下几种情况
 * table初始化状态idle到waiting的状态
 * table从等待状态waiting，由于过号，再次叫号后切换到waiting状态
 * table从就餐状态dining，由于结账，叫新号切换到waiting状态
+
 所以无论处于哪种状态，只要是对table的status执行waiting状态的put更新，都是叫新号的过程，后台会启动叫号逻辑
 ```
 curl -X PUT http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d8f6c22880ad4b8f38fed8db4fcc50e350849c1d' -d status=waiting
