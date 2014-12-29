@@ -105,3 +105,7 @@ curl -X PUT http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 {"id": 1, "table_number": "minTable3", "table_type": 2, "status": "waiting", "regstration": {"id": 1, "phone": "18600367128", "table_type": 2, "queue_number": 0, "table": 1}}
 ```
 
+NOTE: 当没有新号时，返回的regstration置为空，status为idle
+
+**_其他table的更新操作，(PUT)_**
+
