@@ -102,6 +102,6 @@ curl -X PUT http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 ```
 
 ```
-{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "waiting", "regstration": 2}
+{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "waiting", "regstration": {"id": 1, "phone": "18600367128", "table_type": 1, "queue_number": 0, "table": 1}}
 ```
 
