@@ -18,3 +18,8 @@ def get_bang_logo_uptoken(request, bang_id):
 
 * 参考: http://developer.qiniu.com/docs/v6/api/overview/up/form-upload.html
 * 深入熟悉：http://developer.qiniu.com/docs/v6/api/overview/up/upload-models.html
+
+## Why七牛
+
+* http://developer.qiniu.com/docs/v6/api/overview/fop/
+* http://developer.qiniu.com/docs/v6/api/overview/concepts.html
