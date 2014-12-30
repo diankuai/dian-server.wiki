@@ -7,3 +7,5 @@ Welcome to the dian-server wiki!
 [API](api)
 
 [virtualenvwrapper](virtualenvwrapper)
+
+[短信接口](sms-api)
