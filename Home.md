@@ -9,3 +9,5 @@ Welcome to the dian-server wiki!
 [virtualenvwrapper](virtualenvwrapper)
 
 [短信接口](sms-api)
+
+[文件存储-七牛接口](storage-qiniu)
