@@ -1,3 +1,5 @@
+# 通用规则
+
 ### 获取登陆token
 
 ```
@@ -17,6 +19,8 @@ curl -X GET http://127.0.0.1:8000/account/my-account/ -H 'Authorization: Token 7
 ```
 {"username": "david@dk26.com", "email": "david@dk26.com", "alias": null}
 ```
+
+# 餐厅管理页面相关
 
 ### 根据页面需求调用相应API ###
 
@@ -109,3 +113,8 @@ NOTE: 当没有新号时，返回的regstration置为空，status为idle
 
 **_其他table的更新操作，(PUT)_**
 
+# 顾客取号页面相关
+
+* 获取餐厅信息（餐厅名称，欢迎背景图）
+* 提交取号请求
+* 获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了）
