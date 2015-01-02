@@ -128,7 +128,7 @@ curl -X POST http://127.0.0.1:8000/regstration/regstration/ -H 'Authorization: T
 {"id": 5, "phone": "12", "table_type": 2, "queue_number": 5, "table": null, "expire": false}
 ```
 
-**_获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了) _**
+**_ 获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了)  _**
 
 ```
 curl -X GET http://127.0.0.1:8000/restaurant/table-type-regstration/ -H 'Authorization: Token e319369b049d36a74eea44c08e83152e19c5b7f2'
