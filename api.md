@@ -118,5 +118,13 @@ NOTE: 当没有新号时，返回的regstration置为空，status为idle
 # 顾客取号页面相关
 
 * 获取餐厅信息（餐厅名称，欢迎背景图）
-* 提交取号请求
+**_提交取号请求_**
+```
+curl -X POST http://127.0.0.1:8000/regstration/regstration/ -H 'Authorization: Token 36f8531a8d25b9bcd1a0a7e00e4282910a2ef5c3' -d phone=12 -d table_type=2
+```
+
+```
+{"id": 5, "phone": "12", "table_type": 2, "queue_number": 5, "table": null, "expire": false}
+```
+
 * 获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了）
