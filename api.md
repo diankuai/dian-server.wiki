@@ -117,7 +117,8 @@ NOTE: 当没有新号时，返回的regstration置为空，status为idle
 
 # 顾客取号页面相关
 
-* 获取餐厅信息（餐厅名称，欢迎背景图）
+* 获取餐厅信息（餐厅名称，欢迎背景图)
+ 
 **_提交取号请求_**
 ```
 curl -X POST http://127.0.0.1:8000/regstration/regstration/ -H 'Authorization: Token 36f8531a8d25b9bcd1a0a7e00e4282910a2ef5c3' -d phone=12 -d table_type=2
@@ -127,4 +128,12 @@ curl -X POST http://127.0.0.1:8000/regstration/regstration/ -H 'Authorization: T
 {"id": 5, "phone": "12", "table_type": 2, "queue_number": 5, "table": null, "expire": false}
 ```
 
-* 获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了）
+**_获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了) _**
+
+```
+curl -X GET http://127.0.0.1:8000/restaurant/table-type-regstration/ -H 'Authorization: Token e319369b049d36a74eea44c08e83152e19c5b7f2'
+```
+
+```
+[{"table_number": "min1", "regstration": {"id": 2, "phone": "132", "table_type": 1, "queue_number": 2, "table": 1, "expire": false}, "id": 1, "name": "min table"}, {"table_number": "mid1", "regstration": {"id": 4, "phone": "141", "table_type": 2, "queue_number": 1, "table": 2, "expire": false}, "id": 2, "name": "mid table"}, {"table_number": null, "regstration": null, "id": 3, "name": "large table"}]
+```
