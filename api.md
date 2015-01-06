@@ -116,6 +116,16 @@ NOTE: 当没有新号时，返回的registration置为空，status为idle
 # 顾客取号页面相关
 
 * 获取餐厅信息（餐厅名称，欢迎背景图)
+
+**获取用户默认餐厅（当前每个用户就只有一个餐厅，且一个餐厅只属于一个用户）**
+```
+curl -X GET http://127.0.0.1:8000/restaurant/default-restaurant/  -H 'Authorization: Token fe2ef88b9cc1a9ff4dd6b6766abe44c285552e32’
+```
+
+**创建餐厅（不在界面有这个功能，只是为测试和管理）**
+```
+curl -X POST http://127.0.0.1:8000/restaurant/create-restaurant/  -H 'Authorization: Token fe2ef88b9cc1a9ff4dd6b6766abe44c285552e32' -d name=ok
+```
  
 **_提交取号请求_**
 ```
