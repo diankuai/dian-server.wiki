@@ -11,3 +11,5 @@ Welcome to the dian-server wiki!
 [短信接口](sms-api)
 
 [文件存储-七牛接口](storage-qiniu)
+
+[Python代码注释规范](rule-of-python-comment)
