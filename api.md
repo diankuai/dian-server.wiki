@@ -1,14 +1,7 @@
-#!/usr/bin/python
-# -*- encoding:utf-8 -*-
+### 获取token
 
-a = 'ITaaS'
-
-if len(a) > 5:
-    print 'string a is too long!'
-elif len(a) < 5:
-    print 'string a is too short!'
-else:
-ST http://127.0.0.1:8000/api-token-auth/ -d username=david@dk26.com -d password=123456
+```
+curl -X POST http://127.0.0.1:8000/api-token-auth/ -d username=david@dk26.com -d password=123456
 ```
 
 ```
