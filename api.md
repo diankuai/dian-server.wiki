@@ -1,9 +1,14 @@
-# 通用规则
+#!/usr/bin/python
+# -*- encoding:utf-8 -*-
 
-### 获取登陆token
+a = 'ITaaS'
 
-```
-curl -X POST http://127.0.0.1:8000/api-token-auth/ -d username=david@dk26.com -d password=123456
+if len(a) > 5:
+    print 'string a is too long!'
+elif len(a) < 5:
+    print 'string a is too short!'
+else:
+ST http://127.0.0.1:8000/api-token-auth/ -d username=david@dk26.com -d password=123456
 ```
 
 ```
@@ -71,7 +76,7 @@ curl -X POST http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8
     "table_number": "22",
     "table_type": 2,
     "status": "idle",
-    "regstration": null
+    "registration": null
 }
 ```
 
@@ -81,7 +86,7 @@ curl -X GET http://127.0.0.1:8000/restaurant/table/ -H 'Authorization: Token d8f
 ```
 
 ```
-[{"id": 1, "table_number": "22", "table_type": 2, "status": "idle", "regstration": null}]
+[{"id": 1, "table_number": "22", "table_type": 2, "status": "idle", "registration": null}]
 ```
 
 **_获取单条Table信息(GET)_**
@@ -90,7 +95,7 @@ curl -X GET http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 ```
 
 ```
-{"id": 1, "table_number": "minTable2", "table_type": 2, "status": "idle", "regstration": null}
+{"id": 1, "table_number": "minTable2", "table_type": 2, "status": "idle", "registration": null}
 ```
 
 **_叫号过程，更新桌面状态(PUT)_**
@@ -106,10 +111,10 @@ curl -X PUT http://127.0.0.1:8000/restaurant/table/1/ -H 'Authorization: Token d
 ```
 
 ```
-{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "waiting", "regstration": {"id": 1, "phone": "18600367128", "table_type": 2, "queue_number": 0, "table": 1}}
+{"id": 1, "table_number": "minTable3", "table_type": 2, "status": "waiting", "registration": {"id": 1, "phone": "18600367128", "table_type": 2, "queue_number": 0, "table": 1}}
 ```
 
-NOTE: 当没有新号时，返回的regstration置为空，status为idle
+NOTE: 当没有新号时，返回的registration置为空，status为idle
 
 **_其他table的更新操作，(PUT)_**
 
@@ -121,7 +126,7 @@ NOTE: 当没有新号时，返回的regstration置为空，status为idle
  
 **_提交取号请求_**
 ```
-curl -X POST http://127.0.0.1:8000/regstration/regstration/ -H 'Authorization: Token 36f8531a8d25b9bcd1a0a7e00e4282910a2ef5c3' -d phone=12 -d table_type=2
+curl -X POST http://127.0.0.1:8000/registration/registration/ -H 'Authorization: Token 36f8531a8d25b9bcd1a0a7e00e4282910a2ef5c3' -d phone=12 -d table_type=2
 ```
 
 ```
@@ -131,9 +136,11 @@ curl -X POST http://127.0.0.1:8000/regstration/regstration/ -H 'Authorization: T
 **_ 获取当前叫号状态（每个类型的桌子当前各叫到多少号了，该号被分配在哪个桌子了)  _**
 
 ```
-curl -X GET http://127.0.0.1:8000/restaurant/table-type-regstration/ -H 'Authorization: Token e319369b049d36a74eea44c08e83152e19c5b7f2'
+curl -X GET http://127.0.0.1:8000/restaurant/table-type-registration/ -H 'Authorization: Token e319369b049d36a74eea44c08e83152e19c5b7f2'
 ```
 
 ```
-[{"table_number": "min1", "regstration": {"id": 2, "phone": "132", "table_type": 1, "queue_number": 2, "table": 1, "expire": false}, "id": 1, "name": "min table"}, {"table_number": "mid1", "regstration": {"id": 4, "phone": "141", "table_type": 2, "queue_number": 1, "table": 2, "expire": false}, "id": 2, "name": "mid table"}, {"table_number": null, "regstration": null, "id": 3, "name": "large table"}]
+[{"table_number": "min1", "registration": {"id": 2, "phone": "132", "table_type": 1, "queue_number": 2, "table": 1, "expire": false}, "id": 1, "name": "min table"}, {"table_number": "mid1", "registration": {"id": 4, "phone": "141", "table_type": 2, "queue_number": 1, "table": 2, "expire": false}, "id": 2, "name": "mid table"}, {"table_number": null, "registration": null, "id": 3, "name": "large table"}]
 ```
+
+    print 'string a is ok'
