@@ -12,4 +12,6 @@ Welcome to the dian-server wiki!
 
 [文件存储-七牛接口](storage-qiniu)
 
+[celery+rabbitmq环境](celery)
+
 [Python代码注释规范](rule-of-python-comment)
