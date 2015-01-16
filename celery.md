@@ -28,4 +28,7 @@ pip install django-celery
 import djcelery
 djcelery.setup_loader()
 BROKER_URL = 'amqp://dian:dian@localhost:5672/dianvhost'
+
+# start celery
+python manage.py celery worker --loglevel=info
 ```
