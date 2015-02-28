@@ -9,7 +9,7 @@ yum -y update
 yum install vim git tmux
 ```
 
-# bang-server 安装
+# dian-server 安装
 
 
 ## install nginx
@@ -109,29 +109,33 @@ skip-character-set-client-handshake
 
 [账号准备](host-account)
 
-## 获取代码(with user bang)
+## 获取代码(with user dian)
 ```
 cd ~
 git clone ...
 ```
 
 ```
-cd [bang-server]
-virtualenv -p /usr/local/bin/python2.7 .venv
+cd [dian-server]
+# sudo pip install virtualenv
+virtualenv -p /usr/bin/python2.7 .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+准备django静态文件
+
 ```
-cd [bang-server]
+cd [dian-server]
 source .venv/bin/activate
-cd bangx2
+cd dian
 python manage.py collectstatic
 ```
 
 ## 准备本地配置文件
 
 ```
-cd [bang-server]/bangx2
+cd [dian-server]/dian
 cp local/local_settings_samples.py local/local_settings.py
 ```
 then edit local_settings.py
@@ -140,30 +144,30 @@ then edit local_settings.py
 ## 准备数据库
 
 ```
-mysql> create database bangx2;
-mysql> create user bangx2;
-mysql> grant all privileges on bangx2.* to bangx2@localhost identified by '123456';
+mysql> create database dian;
+mysql> create user dian;
+mysql> grant all privileges on dian.* to dian@localhost identified by '123456';
 mysql> flush privileges;
 ```
 
 ```
-cd [bang-server]
+cd [dian-server]
 source .venv/bin/activate
-cd [bang-server]/bangx2
+cd [dian-server]/dian
 python manage.py syncdb
 (do not create super user in syncdb)
 python manage.py migrate
-python manage.py createsuperuse
+python manage.py createsuperuser
 ```
 
 
 ## 配置 nginx
 
 
-[bang-server]/bang_nginx.conf
+link [dian-server]/dian_nginx.conf to nginx
 
 ```
-ln -s [bang-server]/bang_nginx.conf /etc/nginx/conf.d/ 
+sudo ln -s /home/dian/dian-server/run/dian_nginx.conf /etc/nginx/conf.d/
 ```
 
 edit /etc/nginx/nginx.conf
@@ -171,7 +175,7 @@ edit /etc/nginx/nginx.conf
 set 
 
 ```
-user = bang
+user = dian
 ```
 
 
@@ -228,6 +232,11 @@ systemctl reload bang.service
 # 停止服务
 systemctl stop bang.service
 ```
+
+
+
+
+
 
 # bang-ui 安装
 
