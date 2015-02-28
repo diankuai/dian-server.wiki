@@ -1,5 +1,7 @@
 Welcome to the dian-server wiki!
 
+[部署正式环境](deploy-on-centos7)
+
 [开发环境准备](develop-prepare)
 
 [实体](entity)
