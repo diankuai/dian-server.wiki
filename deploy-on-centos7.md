@@ -182,10 +182,10 @@ user = dian
 ## 配置 supervisor
 
 ```
-sudo mkdir /var/run/bang
-chown bang:bang /var/run/bang
-sudo mkdir /var/log/bang
-chown bang:bang /var/log/bang
+sudo mkdir /var/run/dian
+sudo chown dian:dian /var/run/dian
+sudo mkdir /var/log/dian
+sudo chown dian:dian /var/log/dian
 ```
 
 配置文件样例
@@ -197,13 +197,13 @@ echo_supervisord_conf > /etc/supervisord.conf
 开启API服务
 
 ```
-supervisord -c [bang-server]/supervisord.conf
+supervisord -c [dian-server]/supervisord.conf
 ```
 
 重启服务
 
 ```
-supervisorctl -c [bang-server]/supervisord.conf restart all
+supervisorctl -c [dian-server]/supervisord.conf restart all
 ```
 
 关闭全部服务
@@ -215,22 +215,22 @@ ps -ef|grep uwsgi|awk '{print $2}'|xargs kill -9
 ## 配置bang服务
 
 ```
-sudo cp /home/bang/bang-server/bang.service /usr/lib/systemd/system/
-sudo ln -s /home/bang/bang-server/bang-run.conf /usr/lib/tmpfiles.d/
+sudo cp /home/dian/dian-server/run/dian.service /usr/lib/systemd/system/
+sudo ln -s /home/dian/dian-server/run/dian-run.conf /usr/lib/tmpfiles.d/
 ```
 
 ```
 #设置开机启动服务
-systemctl enable bang.service
+systemctl enable dian.service
 ```
 
 ```
 # 启动服务
-systemctl start bang.service
+systemctl start dian.service
 # 重启服务
-systemctl reload bang.service
+systemctl reload dian.service
 # 停止服务
-systemctl stop bang.service
+systemctl stop dian.service
 ```
 
 
