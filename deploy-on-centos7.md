@@ -38,6 +38,7 @@ systemctl start nginx.service
 
 关闭防火墙
 ```
+// 以下内容不适用于centos7
 service iptables stop
 chkconfig iptables off
 chkconfig iptables —list|grep iptables
@@ -76,7 +77,7 @@ yum -y install mariadb-server mariadb
 ```
 
 ```
-sudo yum install mysql-devel.x86_64
+sudo yum install mariadb-devel.x86_64
 ```
 
 Then we create the system startup links for MySQL (so that MySQL starts automatically whenever the system boots) and start the MySQL server:
@@ -104,6 +105,9 @@ skip-character-set-client-handshake
 ```
 
 
+## 创建账号
+
+[账号准备](host-account)
 
 ## 获取代码(with user bang)
 ```
