@@ -212,7 +212,7 @@ supervisorctl -c [dian-server]/supervisord.conf restart all
 ps -ef|grep uwsgi|awk '{print $2}'|xargs kill -9
 ```
 
-## 配置bang服务
+## 配置dian服务
 
 ```
 sudo cp /home/dian/dian-server/run/dian.service /usr/lib/systemd/system/
