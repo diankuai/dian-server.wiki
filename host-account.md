@@ -4,7 +4,7 @@
 adduser dian
 ```
 
-生成公钥
+## 生成公钥
 ```
 ssh-keygen -t rsa  
 ```
