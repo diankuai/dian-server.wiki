@@ -238,7 +238,7 @@ systemctl stop dian.service
 
 
 
-# bang-ui 安装
+# dian-ui 安装
 
 
 
@@ -289,7 +289,7 @@ git clone ...
 
 ## 编译ui
 ```
-cd [bang-ui]
+cd [dian-ui]
 npm install
 bower install
 cp app/scripts/config_sample.js app/scripts/config.js
