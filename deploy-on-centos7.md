@@ -280,6 +280,11 @@ sudo gem sources -a http://ruby.taobao.org/
 sudo gem sources -r https://rubygems.org/
 ```
 
+安装bower
+
+```
+sudo npm install -g bower
+```
 
 ## 获取代码
 ```
