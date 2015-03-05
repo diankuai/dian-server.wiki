@@ -242,20 +242,19 @@ rabbitmqctl set_permissions -p /dian dian ".*" ".*" ".*"
 
 配置django
 [dian_project]/dian/local/local_settings.py 中，配置以下关于djcelery的内容：
-
-BROKER_HOST = "127.0.0.1"
-BROKER_PORT = 5672
-BROKER_VHOST = "/kratos"
-BROKER_USER = "kratos"
-BROKER_PASSWORD = "xxxxxx"
+```
+BROKER_URL = 'amqp://dian:123456@localhost:5672/dian'
+```
 
 使用异步框架
 
 启动celery-worker
 在dian的python环境下，执行：
 
+```
 cd [dian_project]
 ./run/run_celery_worker.sh
+```
 
 目前的配置，日志文件临时记录在：
 
