@@ -18,3 +18,17 @@ python manage.py createsuperuser
 ```
 cp dian/local/local_settings_sample.py dian/local/local_settings.py
 ```
+
+
+### Install rabbitmq on mac os
+
+开发环境(mac)
+
+```
+brew install rabbitmq
+ln -sfv /usr/local/opt/rabbitmq/*.plist ~/Library/LaunchAgents
+launchctl load ~/Library/LaunchAgents/homebrew.mxcl.rabbitmq.plist
+```
+add PATH=$PATH:/usr/local/sbin to your .bash_profile or .profile or .zshrc
+
+The server can then be started with rabbitmq-server. All scripts run under your own user account. Sudo is not required.
