@@ -1,5 +1,7 @@
 Welcome to the dian-server wiki!
 
+[正式环境重启服务](reload-service-for-dian-server)
+
 [部署正式环境](deploy-on-centos7)
 
 [开发环境准备](develop-prepare)
