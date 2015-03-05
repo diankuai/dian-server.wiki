@@ -212,6 +212,30 @@ supervisorctl -c [dian-server]/supervisord.conf restart all
 ps -ef|grep uwsgi|awk '{print $2}'|xargs kill -9
 ```
 
+## 配置 rabbitmq
+
+How can I install the packages from the EPEL software repository?
+
+```
+rpm -Uvh http://download.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
+```
+
+安装rabbitmq-server
+
+```
+yum install erlang
+rpm --import http://www.rabbitmq.com/rabbitmq-signing-key-public.asc
+yum install rabbitmq-server
+```
+
+配置自启动 及 启动rabbitmq
+```
+sudo systemctl enable rabbitmq-server.service
+sudo systemctl start rabbitmq-server.service
+```
+
+
+
 ## 配置dian服务
 
 ```
