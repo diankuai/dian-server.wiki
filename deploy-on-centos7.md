@@ -233,7 +233,33 @@ yum install rabbitmq-server
 sudo systemctl enable rabbitmq-server.service
 sudo systemctl start rabbitmq-server.service
 ```
+配置rabbitmq
+```
+rabbitmqctl add_user dian 123456
+rabbitmqctl add_vhost /dian
+rabbitmqctl set_permissions -p /dian dian ".*" ".*" ".*"
+```
 
+配置django
+[dian_project]/dian/local/local_settings.py 中，配置以下关于djcelery的内容：
+
+BROKER_HOST = "127.0.0.1"
+BROKER_PORT = 5672
+BROKER_VHOST = "/kratos"
+BROKER_USER = "kratos"
+BROKER_PASSWORD = "xxxxxx"
+
+使用异步框架
+
+启动celery-worker
+在dian的python环境下，执行：
+
+cd [dian_project]
+./run/run_celery_worker.sh
+
+目前的配置，日志文件临时记录在：
+
+/tmp/rabbitmq.log
 
 
 ## 配置dian服务
