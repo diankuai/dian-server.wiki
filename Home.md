@@ -17,3 +17,5 @@ Welcome to the dian-server wiki!
 [celery+rabbitmq环境](celery)
 
 [Python代码注释规范](rule-of-python-comment)
+
+[开发约定](develop-contract)
