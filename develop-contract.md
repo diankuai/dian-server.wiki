@@ -5,7 +5,9 @@
 * （需在commit中增加变更配置项的相关信息）
 
 
-### 提交的代码中需标示issue号
+### 提交信息规范
+
+* comment中需标示issue号
 
 ```
 #26 fix some thing
