@@ -16,7 +16,6 @@
 
 
 # ver 1.1.0
-### sprint2
 
 ### sprint1
 * http://rp.dk26.com/diankuai-20150310
