@@ -1,6 +1,6 @@
 ### 部署服务器上model更新时的操作
 
-#### 对于已使用过south的app（django中的app）
+#### 对于已正常应用了south的app（django中的app）
 
 ```
 # 需在dian的python环境下
@@ -16,7 +16,7 @@ python manage.py migrate [app_name]
 
 ---
 
-#### 对于未使用过south的模块
+#### 对于未正常应用south的模块
 
 首先执行初始化
 
