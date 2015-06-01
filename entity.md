@@ -29,7 +29,7 @@ class Member(models.Model):
 ```
 
 
-## 餐厅
+# 餐厅
 
 ```python
 class Restaurant(models.Model):
