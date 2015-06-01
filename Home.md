@@ -9,13 +9,27 @@ Welcome to the dian-server wiki!
 
 # 开发
 
+## 环境
+
 [开发环境准备](develop-prepare)
+[virtualenvwrapper](virtualenvwrapper)
+
+## 设计
 
 [实体](entity)
 
 [API](api)
 
-[virtualenvwrapper](virtualenvwrapper)
+
+## 协作
+
+[Python代码注释规范](rule-of-python-comment)
+
+[开发约定](develop-contract)
+
+## 参考
+
+
 
 [短信接口](sms-api)
 
@@ -25,18 +39,9 @@ Welcome to the dian-server wiki!
 
 [celery+rabbitmq环境](celery)
 
-[Python代码注释规范](rule-of-python-comment)
-
-[开发约定](develop-contract)
-
-
-
-
-
-
-
-
 
 # 产品
+
+## 设计
 
 [产品原型](product-rp)
