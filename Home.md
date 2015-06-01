@@ -9,25 +9,25 @@ Welcome to the dian-server wiki!
 
 # 开发
 
-## 环境
+### 环境
 
 [开发环境准备](develop-prepare)
 [virtualenvwrapper](virtualenvwrapper)
 
-## 设计
+### 设计
 
 [实体](entity)
 
 [API](api)
 
 
-## 协作
+### 协作
 
 [Python代码注释规范](rule-of-python-comment)
 
 [开发约定](develop-contract)
 
-## 参考
+### 参考
 
 
 
