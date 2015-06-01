@@ -1,6 +1,9 @@
 
 ### 准备Python环境 (建议使用 [virtualenvwrapper](https://github.com/diankuai/dian-server/wiki/virtualenvwrapper) )
+
 ```
+cd [dian-server]
+# workon xxxx (to entry python virtual env)
 pip install -r requirements.txt
 ```
 
