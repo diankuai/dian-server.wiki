@@ -1,4 +1,4 @@
 # 特定方法
 
-### [不使用]  Django REST framework 提供的 [Class based views](http://www.django-rest-framework.org/tutorial/3-class-based-views/)
+### {{不使用}}  Django REST framework 提供的 [Class based views](http://www.django-rest-framework.org/tutorial/3-class-based-views/)
 
