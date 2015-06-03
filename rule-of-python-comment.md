@@ -2,7 +2,7 @@
 
 ### 引用需分行列出
 
-正确：
+正确
 
 ```python
 from rest_framework.serializers import ModelSerializer
