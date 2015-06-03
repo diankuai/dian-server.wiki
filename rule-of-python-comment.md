@@ -16,6 +16,21 @@ from rest_framework.serializers import TimeField
 from rest_framework.serializers import ModelSerializer, IntegerField, SerializerMethodField, TimeField
 ```
 
+### 不能使用相对引用
+
+正确
+
+```python 
+from registration.serializers import RegistrationSerializer
+```
+
+
+错误
+
+```python
+from .serializers import RegistrationSerializer
+```
+
 # Python代码注释规范
 ## 函数注释
 ```python
