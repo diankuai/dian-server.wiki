@@ -15,6 +15,15 @@ Welcome to the dian-server wiki!
 
 [virtualenvwrapper](virtualenvwrapper)
 
+
+### 协作
+
+[开发约定](develop-contract)
+
+[Python编码规范](rule-of-python-comment)
+
+[工程约定](rule-of-this-project)
+
 ### 设计
 
 [实体](entity)
@@ -22,15 +31,7 @@ Welcome to the dian-server wiki!
 [API](api)
 
 
-### 协作
-
-[Python代码注释规范](rule-of-python-comment)
-
-[开发约定](develop-contract)
-
 ### 参考
-
-
 
 [短信接口](sms-api)
 
