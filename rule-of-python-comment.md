@@ -1,5 +1,23 @@
-### Python代码注释规范
-#### 函数注释
+# 编码风格
+
+### 引用需分行列出
+
+正确：
+
+```python
+from rest_framework.serializers import ModelSerializer
+from rest_framework.serializers import IntegerField
+from rest_framework.serializers import SerializerMethodField
+from rest_framework.serializers import TimeField
+```
+错误
+
+```python
+from rest_framework.serializers import ModelSerializer, IntegerField, SerializerMethodField, TimeField
+```
+
+# Python代码注释规范
+## 函数注释
 ```python
 def get_order(user_id, order_id):
     """
