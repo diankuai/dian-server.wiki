@@ -32,7 +32,7 @@ from .serializers import RegistrationSerializer
 ```
 
 # Python代码注释规范
-## 函数注释
+## 接口注释
 
 Example: 
     
