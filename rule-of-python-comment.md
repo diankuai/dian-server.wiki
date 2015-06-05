@@ -33,17 +33,57 @@ from .serializers import RegistrationSerializer
 
 # Python代码注释规范
 ## 函数注释
-```python
-def get_order(user_id, order_id):
-    """
-    :param user_id: id of user
-    :type user_id: str
-    :param order_id: id of order
-    :type order_id: int
 
-    :return: Order
-    """
+Example: 
+    
+```python
+
+    @api_view(["POST"])
+    def foo_view(request):
+        """
+        Your docs
+        ---
+        # YAML (must be separated by `---`)
+
+        type:
+          name:
+            required: true
+            type: string
+          url:
+            required: false
+            type: url
+          created_at:
+            required: true
+            type: string
+            format: date-time
+
+        serializer: .serializers.FooSerializer
+        omit_serializer: false
+
+        parameters_strategy: merge
+        omit_parameters:
+            - path
+        parameters:
+            - name: name
+              description: Foobar long description goes here
+              required: true
+              type: string
+              paramType: form
+            - name: other_foo
+              paramType: query
+            - name: other_bar
+              paramType: query
+            - name: avatar
+              type: file
+
+        responseMessages:
+            - code: 401
+              message: Not authenticated
+        """
 ```
+
+
+
 #### 类注释
 ```python
 class Order(object):
