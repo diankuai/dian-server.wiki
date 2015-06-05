@@ -57,8 +57,8 @@ Example:
             type: string
             format: date-time
 
-        serializer: .serializers.FooSerializer
-        omit_serializer: false
+        # serializer: .serializers.FooSerializer
+        # omit_serializer: false
 
         parameters_strategy: merge
         omit_parameters:
@@ -82,7 +82,7 @@ Example:
         """
 ```
 
-
+详细参考：http://django-rest-swagger.readthedocs.org/en/latest/yaml.html
 
 #### 类注释
 ```python
