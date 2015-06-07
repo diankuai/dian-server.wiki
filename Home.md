@@ -41,6 +41,7 @@ Welcome to the dian-server wiki!
 
 [celery+rabbitmq环境](celery)
 
+[为什么回避RESTful](fuck-restful)
 
 # 产品
 
