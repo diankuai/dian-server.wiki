@@ -48,3 +48,7 @@ Welcome to the dian-server wiki!
 ### 设计
 
 [产品原型](product-rp)
+
+### 流程
+
+[点菜流程](ordered-flow)
