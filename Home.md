@@ -6,6 +6,8 @@ Welcome to the dian-server wiki!
 
 [部署正式环境](deploy-on-centos7)
 
+[域名使用](domain-config)
+
 
 # 开发
 
