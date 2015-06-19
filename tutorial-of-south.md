@@ -1,5 +1,14 @@
 ### 部署服务器上model更新时的操作
 
+#### 快捷操作
+
+```
+workon dian
+cd [dian-server]
+./tools/batch_shemamigration.sh
+python dian/manage.py migrate
+```
+
 #### 对于已正常应用了south的app（django中的app）
 
 ```
