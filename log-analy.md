@@ -18,4 +18,5 @@ goaccess config
 
 ```
 log-format %h %^[%d:%^] "%r" %s %b "%R" "%u" %^ %T
+date-format %d/%b/%Y
 ```
