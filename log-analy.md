@@ -1,3 +1,21 @@
 https://lincolnloop.com/blog/tracking-application-response-time-nginx/
 
 https://rtcamp.com/tutorials/nginx/log-parsing/
+
+
+### dian_server log format
+
+nginx log_format
+
+```
+    log_format  timed_combined  '$remote_addr - $remote_user [$time_local] "$request" '
+                      '$status $body_bytes_sent "$http_referer" '
+                      '"$http_user_agent" "$http_x_forwarded_for" '
+                      '$request_time $upstream_response_time';
+```
+
+goaccess config
+
+```
+log-format %h %^[%d:%^] "%r" %s %b "%R" "%u" %^ %T
+```
