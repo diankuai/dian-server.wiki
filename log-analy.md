@@ -17,6 +17,6 @@ nginx log_format
 goaccess config
 
 ```
-log-format %h %^[%d:%^] "%r" %s %b "%R" "%u" %^ %T
+log-format %h %^[%d:%^] "%r" %s %b "%R" "%u" "%^" %D
 date-format %d/%b/%Y
 ```
