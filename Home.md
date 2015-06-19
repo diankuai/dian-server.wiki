@@ -8,6 +8,7 @@ Welcome to the dian-server wiki!
 
 [域名使用](domain-config)
 
+[日志分析参考](log-analy)
 
 # 开发
 
