@@ -33,6 +33,7 @@ Welcome to the dian-server wiki!
 
 [API](api)
 
+[命名规范](api-url-rule)
 
 ### 参考
 
