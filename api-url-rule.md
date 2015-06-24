@@ -69,7 +69,7 @@ list-xxx-detail
 
 ```
 list-xxx-by-aaa
+list-xxx-order-by-aaa
+get-xxx-for-wp
 ```
 
-* 主要以 by-aaa 的形式体现
-* 还有比如，order-by-bbb
