@@ -83,6 +83,8 @@ python manage.py migrate [app_name]
 
 ### 如果model和migrations都在， **数据表存在但是和migrations中的记录不符（即不是常规情况下操作的）**
 
+通常是执行migrate时，会提示某个表已存在这样的错误。这时，就按以下方式执行：
+
 ```
 python manage.py migrate [app_name] --fake
 ```
