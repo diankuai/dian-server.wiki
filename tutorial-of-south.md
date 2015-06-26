@@ -1,5 +1,31 @@
-### 部署服务器上model更新时的操作
+# 用处
 
+在model有变更后，能够保持数据库中数据不丢的情况下，对数据库的表结构进行改变。
+
+# 用法
+
+## 常规情况
+
+### 初始化
+
+全新的工程（各模块下没有migrations文件），配置好数据库连接后
+
+首先执行syncdb，会正常建立各model的数据表
+
+```
+python manage.py syncdb
+```
+
+有的第三方包（比如djcelery）内部也会使用south，并内部已包含migrations文件，就会提示：
+
+```
+Not synced (use migrations):
+ - djcelery
+ - rest_framework.authtoken
+(use ./manage.py migrate to migrate these)
+```
+
+按照以上操作，执行一遍 ```python manage.py migrate```，所有的表就会正常建好。
 
 #### 在项目中不使用south
 
