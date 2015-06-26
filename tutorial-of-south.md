@@ -71,33 +71,21 @@ python dian/manage.py migrate
 
 ## 非常规情况下的处理
 
-### 如果model创建，但是还没通过syncdb创建数据表
+通常是目录中的migrations文件夹还在，但是数据库被手动删除了的情况。
+** migrations记录了可追溯的数据表变更记录，手动干预后显然就同步混乱了。**
 
+### 如果model和migrations都在，但是 **数据表不存在**
+
+执行以下命令，来创建表
 ```
 python manage.py migrate [app_name]
 ```
 
-### 如果已存在和model对应的数据表
+### 如果model和migrations都在， **数据表存在但是和migrations中的记录不符（即不是常规情况下操作的）**
 
 ```
 python manage.py migrate [app_name] --fake
 ```
-
-修改model，然后
-
-```python
-python manage.py schemamigration [app_name] --auto
-python manage.py migrate [app_name]
-```
-
-
-
-
-
-
-
-
-
 
 
 ## 已应用过south的工程空间，想放弃使用south
