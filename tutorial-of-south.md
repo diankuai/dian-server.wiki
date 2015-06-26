@@ -38,6 +38,8 @@ Not synced (use migrations):
 ```
 python manage.py schemamigration [app_name] --initial
 ```
+其中，[app_name]: 项目中django的app名称，比如：account，restaurant
+
 
 或者，使用快捷脚本，直接对工程所有模块批量修改:
 
@@ -67,61 +69,15 @@ python dian/manage.py migrate
 ```
 
 
-#### 在项目中不使用south
+## 非常规情况下的处理
 
-如果觉得south难搞定，可以按以下办法放弃使用：
-
-1. 删除数据库
-
-2. 移除south的相关文件
-
-```
-cd [dian-server]/dian
-find . -type d|grep migrations|xargs rm -rf
-```
-
-以后每次model变化后，执行以下命令初始化数据库：
-
-```
-python manage.py syncdb
-python manage.py migrate
-```
-
-#### 快捷操作
-
-```
-workon dian
-cd [dian-server]
-./tools/batch_shemamigration.sh
-python dian/manage.py migrate
-```
-
-
-#### 对于已正常应用了south的app（django中的app）
-
-```
-# 需在dian的python环境下
-cd [dian-server]/dian
-python manage.py schemamigration [app_name] --auto
-python manage.py migrate [app_name]
-```
-
-其中：
-
-* dian-server: dian根目录
-* app_name: 项目中django的app名称，比如：account，restaurant
-
----
-
-#### 对于未正常应用south的模块
-
-##### 如果model创建，但是还没通过syncdb创建数据表
+### 如果model创建，但是还没通过syncdb创建数据表
 
 ```
 python manage.py migrate [app_name]
 ```
 
-##### 如果已存在和model对应的数据表
+### 如果已存在和model对应的数据表
 
 ```
 python manage.py migrate [app_name] --fake
@@ -133,6 +89,36 @@ python manage.py migrate [app_name] --fake
 python manage.py schemamigration [app_name] --auto
 python manage.py migrate [app_name]
 ```
+
+
+
+
+
+
+
+
+
+
+
+## 已应用过south的工程空间，想放弃使用south
+
+如果觉得south难搞定，可以按以下办法放弃使用：
+
+1. 删除数据库
+2. 执行以下命令，以移除south的相关文件
+
+```
+cd [dian-server]/dian
+find . -type d|grep migrations|xargs rm -rf
+```
+
+以后某个model变化后，需手动从数据库中删除对应的表，然后再执行以下命令初始化表：
+
+```
+python manage.py syncdb
+（如果需要）python manage.py migrate
+```
+
 
 ---
 
