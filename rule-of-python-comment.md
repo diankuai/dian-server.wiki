@@ -57,12 +57,8 @@ Example:
             type: string
             format: date-time
 
-        # serializer: .serializers.FooSerializer
-        # omit_serializer: false
-
-        parameters_strategy: merge
-        omit_parameters:
-            - path
+        serializer: .serializers.FooSerializer
+        
         parameters:
             - name: name
               description: Foobar long description goes here
