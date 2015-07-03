@@ -126,7 +126,7 @@ class Registration(models.Model):
     reg_method = models.IntegerField("register method", default=0)
 ```
 
-# 奖励记录（及相应奖励策略结合排号实体的副本）
+### 奖励记录（及相应奖励策略结合排号实体的副本）
 
 ```python
 class StrategyDup(models.Model):
