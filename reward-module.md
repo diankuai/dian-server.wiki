@@ -15,7 +15,7 @@
 * operator 条件运算符，目前默认均为 0：大于
 * count - 条件数量
 
-### Coupon
+### Coupon（优惠券）
 
 * member(fk)
 * restaurant(fk)
