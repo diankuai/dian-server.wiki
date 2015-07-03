@@ -2,7 +2,7 @@
 
 [奖励模块实体](reward-module)
 
-# 顾客
+### 顾客
 
 ```python
 class Member(models.Model):
@@ -33,7 +33,7 @@ class Member(models.Model):
 ```
 
 
-# 餐厅
+### 餐厅
 
 ```python
 class Restaurant(models.Model):
@@ -52,7 +52,7 @@ class Restaurant(models.Model):
 ```
 
 
-# 餐桌类型
+### 餐桌类型
 
 ```python
 class TableType(models.Model):
@@ -65,7 +65,7 @@ class TableType(models.Model):
 ```
 
 
-# 超时奖励策略类型
+### 超时奖励策略类型
 
 ```python
 class Strategy(models.Model):
@@ -86,7 +86,7 @@ class Strategy(models.Model):
 ```
 
 
-# 排号实体
+### 排号实体
 
 ```python
 class Registration(models.Model):
