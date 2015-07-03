@@ -2,6 +2,7 @@
 
 [奖励模块实体](reward-module)
 
+[游戏模块实体](game-module)
 
 # 较早版本，未进行同步
 
