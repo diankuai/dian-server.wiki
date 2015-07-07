@@ -1,0 +1,56 @@
+# Python代码注释规范
+## 【重要】接口注释
+
+Example: 
+    
+```python
+
+    @api_view(["POST"])
+    def foo_view(request):
+        """
+        Your docs
+        ---
+        # YAML (must be separated by `---`)
+
+        type:
+          name:
+            required: true
+            type: string
+          url:
+            required: false
+            type: url
+          created_at:
+            required: true
+            type: string
+            format: date-time
+
+        serializer: .serializers.FooSerializer
+        
+        parameters:
+            - name: name
+              description: Foobar long description goes here
+              required: true
+              type: string
+              paramType: form
+            - name: other_foo
+              paramType: query
+            - name: other_bar
+              paramType: query
+            - name: avatar
+              type: file
+
+        responseMessages:
+            - code: 401
+              message: Not authenticated
+        """
+```
+
+详细参考：http://django-rest-swagger.readthedocs.org/en/latest/yaml.html
+
+## 类注释
+```python
+class Order(object):
+    """
+    Description of Order Class
+    """
+```
