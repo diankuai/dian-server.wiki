@@ -23,6 +23,8 @@ Welcome to the dian-server wiki!
 
 [开发约定](develop-contract)
 
+[【重要】Python注释规范](rule-of-api-comment)
+
 [Python编码规范](rule-of-python-comment)
 
 [工程约定](rule-of-this-project)
