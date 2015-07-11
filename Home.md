@@ -16,6 +16,8 @@ Welcome to the dian-server wiki!
 
 [开发环境准备](develop-prepare)
 
+[测试资源](test-server)
+
 [virtualenvwrapper](virtualenvwrapper)
 
 
