@@ -39,6 +39,8 @@ Welcome to the dian-server wiki!
 
 [命名规范](api-url-rule)
 
+[日志](logging-utils)
+
 ### 参考
 
 [短信接口](sms-api)
