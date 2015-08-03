@@ -1,4 +1,4 @@
-# 主要使用
+# 正式服务
 
 * API: api.diankuai.cn
 * console: c.diankuai.cn
