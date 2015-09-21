@@ -235,9 +235,9 @@ sudo systemctl start rabbitmq-server.service
 ```
 配置rabbitmq
 ```
-rabbitmqctl add_user dian 123456
-rabbitmqctl add_vhost /dian
-rabbitmqctl set_permissions -p /dian dian ".*" ".*" ".*"
+rabbitmqctl add_user dian dian
+rabbitmqctl add_vhost dianvhost
+rabbitmqctl set_permissions -p dianvhost dian ".*" ".*" ".*"
 ```
 
 配置django
