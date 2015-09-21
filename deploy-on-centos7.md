@@ -235,7 +235,7 @@ sudo systemctl start rabbitmq-server.service
 ```
 配置rabbitmq
 ```
-rabbitmqctl add_user dian dian
+rabbitmqctl add_user dian 123456
 rabbitmqctl add_vhost dianvhost
 rabbitmqctl set_permissions -p dianvhost dian ".*" ".*" ".*"
 ```
@@ -243,7 +243,7 @@ rabbitmqctl set_permissions -p dianvhost dian ".*" ".*" ".*"
 配置django
 [dian_project]/dian/local/local_settings.py 中，配置以下关于djcelery的内容：
 ```
-BROKER_URL = 'amqp://dian:123456@localhost:5672/dian'
+BROKER_URL = 'amqp://dian:123456@localhost:5672/dianvhost'
 ```
 
 使用异步框架
