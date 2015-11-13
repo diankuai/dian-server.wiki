@@ -65,4 +65,3 @@ Welcome to the dian-server wiki!
 
 ![点快](https://cloud.githubusercontent.com/assets/870818/11142912/c3ca134e-8a2b-11e5-8d9b-574367812425.jpg)
 
-![test](/Users/david/Downloads/lADOApOhxM0FAM0DwA_960_1280.jpg)
