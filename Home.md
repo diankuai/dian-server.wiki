@@ -16,6 +16,8 @@ Welcome to the dian-server wiki!
 
 [开发环境准备](develop-prepare)
 
+[docker初始化开发环境](docker-develop-prepare)
+
 [测试资源](test-server)
 
 [virtualenvwrapper](virtualenvwrapper)
